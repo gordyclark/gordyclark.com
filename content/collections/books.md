@@ -18,12 +18,13 @@ genre — the whole list is already on the page, so switching is instant and
 nothing is fetched.
 
 Currently reading: 
-* *Lady Chatterly's Lover* by D. H. Lawrence
+* *The Brothers Karamazov* by Fyodor Dostoevsky (main read)
+* *Dungeon Crawler Carl* by Matt Dinniman (fun read)
 
 ### Quick Stats
 _Nicer charts will come later as I get the software to work_
-* **Total Books:** 410
-* **Distinct Authors:** 279
+* **Total Books:** 412
+* **Distinct Authors:** 281
 * **Most Popular Author:** 11 books by Sandon Branderson AKA the Brando Sando AKA Bransand Donson AKA Brandon Sanderson
 * **Distinct Genres:** 14
-* **Top Three Genres:** Literature (109 titles), Science Fiction (91 titles), and Nonfiction (54 titles)
+* **Top Three Genres:** Literature (110 titles), Science Fiction (91 titles), and Nonfiction (54 titles)
